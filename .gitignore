@@ -1,0 +1,26 @@
+.DS_Store
+
+# Swift build output
+.build/
+.swiftpm/
+Package.resolved
+
+# Built app bundles and archives
+*.app/
+*.dSYM/
+*.xcarchive/
+*.zip
+
+# Local app data and exports
+Data/
+Exports/
+
+# Local/private Markdown notes; keep only the public README.
+*.md
+!README.md
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo

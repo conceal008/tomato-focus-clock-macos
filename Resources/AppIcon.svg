@@ -1,0 +1,33 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="128" y1="96" x2="896" y2="928" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF6E8"/>
+      <stop offset="0.46" stop-color="#FFDDD3"/>
+      <stop offset="1" stop-color="#D9F7EC"/>
+    </linearGradient>
+    <linearGradient id="tomato" x1="310" y1="230" x2="760" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B5C"/>
+      <stop offset="1" stop-color="#F23028"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="332" y1="164" x2="668" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67D77D"/>
+      <stop offset="1" stop-color="#1B8C5A"/>
+    </linearGradient>
+    <filter id="softShadow" x="116" y="116" width="792" height="812" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="26" stdDeviation="34" flood-color="#A44B42" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="214" fill="url(#bg)"/>
+  <circle cx="248" cy="222" r="54" fill="#FFFFFF" fill-opacity="0.52"/>
+  <circle cx="800" cy="792" r="72" fill="#FFFFFF" fill-opacity="0.34"/>
+  <g filter="url(#softShadow)">
+    <path d="M513 254C664.9 254 788 377.1 788 529C788 680.9 664.9 804 513 804C361.1 804 238 680.9 238 529C238 377.1 361.1 254 513 254Z" fill="url(#tomato)"/>
+    <path d="M506 172C560 198 592 238 604 293C536 258 468 258 401 294C416 237 451 196 506 172Z" fill="url(#leaf)"/>
+    <path d="M516 158C500 214 503 263 528 313" stroke="#157347" stroke-width="38" stroke-linecap="round"/>
+    <path d="M374 365C426 324 509 303 602 323" stroke="#FFB1A7" stroke-width="28" stroke-linecap="round" opacity="0.58"/>
+    <circle cx="513" cy="529" r="176" fill="#FFF7ED"/>
+    <circle cx="513" cy="529" r="176" stroke="#2F3437" stroke-width="30" opacity="0.10"/>
+    <path d="M513 408V532L620 594" stroke="#2F3437" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="513" cy="529" r="23" fill="#2F3437"/>
+  </g>
+</svg>
